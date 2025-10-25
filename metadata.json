@@ -1,0 +1,5 @@
+{
+  "name": "Zanvexis Relatório Diário de Produção",
+  "description": "A user-friendly web application for production workers to fill in daily production data and automatically generate reports for supervisors.",
+  "requestFramePermissions": []
+}
